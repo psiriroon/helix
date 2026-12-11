@@ -1,3 +1,3 @@
 # helix
 
-The Psiriroon theme for helix
+The Psiri theme for helix

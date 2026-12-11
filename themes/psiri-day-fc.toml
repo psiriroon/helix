@@ -1,34 +1,48 @@
-# Psiriroon Light Theme
+# Psiri Day (Full Color) Theme
 
 # SYNTAX
 
 # Color mappings:
 # background -> white
 # foreground -> black
-#
-# normal     -> foreground
-# comment    -> cyan
-# constant   -> lime
-# variable   -> blue
-# function   -> yellow
-# type       -> purple
 
-"attribute" = "lime"
-"type" = "purple"
-"constructor" = "purple"
-"constant" = "lime"
-"string" = "lime"
-"comment" = { fg = "cyan", bg = "t_cyan", modifiers = ["italic"] }
-"variable" = "blue"
-"label" = "black"
-"punctuation" = "concrete"
-"keyword" = "black"
-"operator" = "black"
-"function" = "yellow"
-"tag" = "gray"
-"namespace" = "black"
-"special" = "black"
-# TODO: add markup section
+"attribute" = "insignificant"
+"type" = "type"
+"constructor" = "function"
+"constant" = "constant"
+"string" = "constant"
+"string.regexp" = "constant"
+"string.special" = "constant"
+"comment" = { fg = "comment", modifiers = ["italic"] }
+"comment.line.documentation" = { fg = "doc-comment", modifiers = ["italic"] }
+"comment.block.documentation" = { fg = "doc-comment", modifiers = ["italic"] }
+"comment.unused" = { fg = "doc-comment", modifiers = ["italic"] }
+"variable" = "variable"
+"label" = "insignificant"
+"punctuation" = "insignificant"
+"keyword" = "insignificant"
+"keyword.control" = "insignificant"
+"keyword.control.conditional" = "important"
+"keyword.control.exception" = "important"
+"keyword.control.import" = "insignificant"
+"keyword.control.repeat" = "important"
+"keyword.control.return" = "important"
+"keyword.operator" = "regular"
+"keyword.special" = "important"
+"operator" = "regular"
+"function" = "function"
+"function.macro" = "function"
+"tag" = "regular"
+"namespace" = "insignificant"
+"special" = "important"
+"embedded" = "regular"
+
+"markup.heading" = { fg = "regular", modifiers = ["bold"] }
+"markup.heading.marker" = "insignificant"
+"markup.list" = "important"
+"markup.bold" = { modifiers = ["bold"] }
+"markup.italic" = { modifiers = ["italic"] }
+"markup.strikethrough" = { modifiers = ["crossed_out"] }
 
 # DIAGNOSTICS
 # Gutter
@@ -70,26 +84,26 @@
 "ui.linenr" = "concrete"
 "ui.linenr.selected" = "black"
 
-"ui.statusline" = { fg = "white", bg = "gray" }
-"ui.statusline.inactive" = { fg = "ivory", bg = "gray"}
+"ui.statusline" = { fg = "ivory", bg = "gray" }
+"ui.statusline.inactive" = { fg = "concrete", bg = "gray"}
 "ui.statusline.normal" = { fg = "t_sky", bg = "blue" }
 "ui.statusline.insert" = { fg = "t_lime", bg = "green" }
 "ui.statusline.select" = { fg = "t_yellow", bg = "orange" }
-"ui.statusline.separator" = "ivory"
+"ui.statusline.separator" = "concrete"
 
 "ui.bufferline" = { fg = "ivory", bg = "gray" }
 "ui.bufferline.active" = { fg = "black", bg = "ivory" }
 "ui.bufferline.background" = { fg = "black", bg = "gray" }
 
-"ui.popup" = { fg = "black", bg = "ivory" }
-"ui.popup.info" = { fg = "black", bg = "ivory" }
+"ui.popup" = { bg = "ivory" }
+"ui.popup.info" = { bg = "ivory" }
 
-"ui.help" = { fg = "black", bg = "ivory" }
+"ui.help" = { fg = "white", bg = "concrete" }
 
 "ui.text" = "black"
 "ui.text.focus" = { underline = { color = "black", style = "line" } }
 "ui.text.inactive" = "gray"
-"ui.text.info" = "blue"
+"ui.text.info" = "black"
 "ui.text.directory" = "sky"
 
 "ui.virtual.ruler" = "t_red"
@@ -99,10 +113,22 @@
 "ui.menu" = { fg = "black", bg = "ivory" }
 "ui.menu.selected" = { fg = "black", bg = "ivory", underline = { color = "black", style = "line" } }
 
-"ui.selection" = { bg = "t_orange" }
+"ui.selection" = { bg = "t_sky" }
 
 # PALETTE
 [palette]
+# Semantic
+"background" = "#FFFAF4" # White
+"regular" = "#0E1019" # Black
+"variable" = "#056DBC" # Blue, variable declarations
+"function" = "#ECAE0A" # Yellow, function declarations
+"type" = "#6A2FBA" # Purple, type declarations
+"important" = "#AC2EB7" # Magenta
+"comment" = "#00AFBF" # Cyan
+"constant" = "#6FB00D" # Lime
+"insignificant" = "#787C79" # Concrete
+"doc-comment" = "#0092EB" # Sky
+
 # Basic
 "black" = "#0E1019"
 "slate" = "#292B35"
@@ -136,4 +162,3 @@
 "t_lime" = "#DBE8BA"
 "t_yellow" = "#FAE7BA"
 "t_orange" = "#F1D6B7"
-

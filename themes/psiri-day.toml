@@ -1,0 +1,163 @@
+# Psiriroon Light Theme
+
+# SYNTAX
+
+# Color mappings:
+# background -> white
+# foreground -> black
+
+"attribute" = "insignificant"
+"type" = "type" "constructor" = "function"
+"constant" = "constant"
+"string" = "constant"
+"string.regexp" = "constant"
+"string.special" = "constant"
+"comment" = { fg = "comment", modifiers = ["italic"] }
+"comment.line.documentation" = { fg = "doc-comment", modifiers = ["italic"] }
+"comment.block.documentation" = { fg = "doc-comment", modifiers = ["italic"] }
+"comment.unused" = { fg = "doc-comment", modifiers = ["italic"] }
+"variable" = "variable"
+"label" = "insignificant"
+"punctuation" = "insignificant"
+"keyword" = "insignificant"
+"keyword.control" = "insignificant"
+"keyword.control.conditional" = "important"
+"keyword.control.exception" = "important"
+"keyword.control.import" = "insignificant"
+"keyword.control.repeat" = "important"
+"keyword.control.return" = "important"
+"keyword.operator" = "regular"
+"keyword.special" = "important"
+"operator" = "regular"
+"function" = "function"
+"function.macro" = "function"
+"tag" = "regular"
+"namespace" = "insignificant"
+"special" = "important"
+"embedded" = "regular"
+
+"markup.heading" = { fg = "regular", modifiers = ["bold"] }
+"markup.heading.marker" = "insignificant"
+"markup.list" = "important"
+"markup.bold" = { modifiers = ["bold"] }
+"markup.italic" = { modifiers = ["italic"] }
+"markup.strikethrough" = { modifiers = ["crossed_out"] }
+
+# DIAGNOSTICS
+# Gutter
+"hint" = "gray"
+"info" = "gray"
+"warning" = "yellow"
+"error" = "red"
+
+# Inline
+"diagnostic" = "black"
+"diagnostic.hint" = "black"
+"diagnostic.info" = "black"
+"diagnostic.warning" = { fg = "yellow", underline = { color = "yellow", style = "curl" } }
+"diagnostic.error" = { fg = "red", underline = { color = "red", style = "curl" }, modifiers = ["bold"] }
+"diagnostic.unecessary" = "gray"
+"diagnostic.deprecated" = { modifiers = ["crossed-out"] }
+
+# DIFF
+"diff.plus" = { fg = "green", bg = "t_green" }
+"diff.minus" = { fg = "red", bg = "t_red" }
+"diff.delta" = { fg = "blue", bg = "t_blue" }
+
+# UI
+"ui.background" = { bg = "white" }
+"ui.background.separator" = "gray"
+
+"ui.cursor" = { fg = "white", bg = "blue" }
+"ui.cursor.normal" = { fg = "white", bg = "blue" }
+"ui.cursor.insert" = { fg = "white", bg = "green" }
+"ui.cursor.select" = { fg = "white", bg = "orange" }
+"ui.cursor.match" = { fg = "white", bg = "concrete" }
+
+"ui.debug.breakpoint" = { fg = "purple" }
+"ui.debug.active" = { fg = "magenta"  }
+
+"ui.gutter" = { bg = "white" }
+"ui.gutter.selected" = { bg = "white" }
+
+"ui.linenr" = "concrete"
+"ui.linenr.selected" = "black"
+
+"ui.statusline" = { fg = "ivory", bg = "gray" }
+"ui.statusline.inactive" = { fg = "concrete", bg = "gray"}
+"ui.statusline.normal" = { fg = "t_sky", bg = "blue" }
+"ui.statusline.insert" = { fg = "t_lime", bg = "green" }
+"ui.statusline.select" = { fg = "t_yellow", bg = "orange" }
+"ui.statusline.separator" = "concrete"
+
+"ui.bufferline" = { fg = "ivory", bg = "gray" }
+"ui.bufferline.active" = { fg = "black", bg = "ivory" }
+"ui.bufferline.background" = { fg = "black", bg = "gray" }
+
+"ui.popup" = { bg = "ivory" }
+"ui.popup.info" = { bg = "ivory" }
+
+"ui.help" = { fg = "white", bg = "concrete" }
+
+"ui.text" = "black"
+"ui.text.focus" = { underline = { color = "black", style = "line" } }
+"ui.text.inactive" = "gray"
+"ui.text.info" = "black"
+"ui.text.directory" = "sky"
+
+"ui.virtual.ruler" = "t_red"
+"ui.virtual.indent-guide" = "gray"
+"ui.virtual.wrap" = "concrete"
+
+"ui.menu" = { fg = "black", bg = "ivory" }
+"ui.menu.selected" = { fg = "black", bg = "ivory", underline = { color = "black", style = "line" } }
+
+"ui.selection" = { bg = "t_sky" }
+
+# PALETTE
+[palette]
+# Semantic
+"background" = "#FFFAF4" # White
+"regular" = "#0E1019" # Black
+"variable" = "#056DBC" # Blue, variable declarations
+"function" = "#ECAE0A" # Yellow, function declarations
+"type" = "#6A2FBA" # Purple, type declarations
+"important" = "#AC2EB7" # Magenta
+"comment" = "#00AFBF" # Cyan
+"constant" = "#6FB00D" # Lime
+"insignificant" = "#787C79" # Concrete
+"doc-comment" = "#0092EB" # Sky
+
+# Basic
+"black" = "#0E1019"
+"slate" = "#292B35"
+"gray" = "#3E434D"
+"concrete" = "#787C79"
+"ivory" = "#B8B8B2"
+"white" = "#FFFAF4"
+
+# Chromatic
+"peach" = "#ED6B5E"
+"red" = "#DD202E"
+"magenta" = "#AC2EB7"
+"purple" = "#6A2FBA"
+"blue" = "#056DBC"
+"sky" = "#0092EB"
+"cyan" = "#00AFBF"
+"teal" = "#D8EBFF"
+"green" = "#007E3F"
+"lime" = "#6FB00D"
+"yellow" = "#ECAE0A"
+"orange" = "#ED6F08"
+
+# Translucent Chromatic
+"t_red" = "#F7C6BF"
+"t_magenta" = "#E3C6E2"
+"t_purple" = "#DBCCE1"
+"t_blue" = "#C1D7E6"
+"t_sky" = "#CDDFE7"
+"t_cyan" = "#C0E7E6"
+"t_green" = "#BFDBBE"
+"t_lime" = "#DBE8BA"
+"t_yellow" = "#FAE7BA"
+"t_orange" = "#F1D6B7"

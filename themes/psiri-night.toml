@@ -18,7 +18,7 @@
 "constructor" = "purple"
 "constant" = "lime"
 "string" = "lime"
-"comment" = { fg = "cyan", bg = "t_cyan", modifiers = ["italic"] }
+"comment" = { fg = "cyan", modifiers = ["italic"] }
 "variable" = "blue"
 "label" = "white"
 "punctuation" = "ivory"
@@ -134,4 +134,3 @@
 "t_lime" = "#2E4416"
 "t_yellow" = "#4A3A13"
 "t_orange" = "#492A17"
-
