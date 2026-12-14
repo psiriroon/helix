@@ -7,7 +7,8 @@
 # foreground -> black
 
 "attribute" = "insignificant"
-"type" = "type" "constructor" = "function"
+"type" = "regular"
+"constructor" = "regular"
 "constant" = "constant"
 "string" = "constant"
 "string.regexp" = "constant"
@@ -16,7 +17,7 @@
 "comment.line.documentation" = { fg = "doc-comment", modifiers = ["italic"] }
 "comment.block.documentation" = { fg = "doc-comment", modifiers = ["italic"] }
 "comment.unused" = { fg = "doc-comment", modifiers = ["italic"] }
-"variable" = "variable"
+"variable" = "regular"
 "label" = "insignificant"
 "punctuation" = "insignificant"
 "keyword" = "insignificant"
@@ -29,8 +30,8 @@
 "keyword.operator" = "regular"
 "keyword.special" = "important"
 "operator" = "regular"
-"function" = "function"
-"function.macro" = "function"
+"function" = "regular"
+"function.macro" = "regular"
 "tag" = "regular"
 "namespace" = "insignificant"
 "special" = "important"
